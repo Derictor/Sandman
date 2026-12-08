@@ -19,7 +19,7 @@
   </ITEM_TECH-BD_SANDMAN_1>
 
   <ITEM_TECH-BD_AREIA_1 UpgradeCost="1">
-    <DescriptionInfo Name="Areia dos Sonhos aprimorado" Description="Aprimora Areia dos Sonhos." IconName="ITEM_AREIA_SONHOS"/>
+    <DescriptionInfo Name="Areia dos Sonhos aprimorada" Description="Aprimora Areia dos Sonhos." IconName="ITEM_AREIA_SONHOS"/>
     <UpgradeRecipe EssenceBonus="5" AdditionalPrimeRes="1" AdditionalSecRes="1">
       <ItemRecipe Value="ITEM_REC-BD_AREIA_SONHOS"/>
     </UpgradeRecipe>
@@ -28,7 +28,7 @@
 
   <!-- Eixo: Itens de Sono e Tempo -->
   <ITEM_TECH-BD_SLEEP UpgradeCost="1">
-    <DescriptionInfo Name="Artes do Sono" Description="Receitas: Máscara do Sono, Pipoca Oniro, Colar dos Sonhos." IconName="ITEM_MASCARA_SONO"/>
+    <DescriptionInfo Name="Artes do Sono" Description="Receitas: Máscara do Sono, Pipoca Onírica, Colar dos Sonhos." IconName="ITEM_MASCARA_SONO"/>
     <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
       <ItemRecipe Value="ITEM_REC-BD_MASCARA_SONO"/>
     </UnlockRecipe>
