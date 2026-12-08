@@ -18,3 +18,7 @@ Validar idioma in-game e comportamento dos espíritos no mapa; implementar event
 - Alterações de mapa 3D = repouso, movimento e reações; habilidades/som de combate = interface de cartas.
 - Publicar mudanças em branches experimentais primeiro, nunca afirmar integração in-game sem teste real.
 - Encerrar Thea 2 após os testes, deixando o executável fechado.
+
+## Prova de carregamento 08/12/2026
+- Primeiro carregamento (cache de itens reconstruído): alertas de filtros ItemCargo vazios para várias entidades oníricas.
+- Reteste com cache existente: menu carregou com 0 erros e 0 avisos; os filtros vazios não foram corrigidos e devem ser auditados separadamente em reconstrução do cache.
