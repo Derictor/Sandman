@@ -22,3 +22,12 @@ Validar idioma in-game e comportamento dos espíritos no mapa; implementar event
 ## Prova de carregamento 08/12/2026
 - Primeiro carregamento (cache de itens reconstruído): alertas de filtros ItemCargo vazios para várias entidades oníricas.
 - Reteste com cache existente: menu carregou com 0 erros e 0 avisos; os filtros vazios não foram corrigidos e devem ser auditados separadamente em reconstrução do cache.
+
+
+## Balanceamento dos eventos e cartas iniciais — 2026-12-08
+### ANTES
+Sandman custava 3 pontos iniciais, domínio Magia, e evento de recrutamento rolava 25% após turno 36.
+### AGORA (candidato)
+Carta UnlockCost=8, UseCost=4, domínio Intelecto (Marovit/Lada/Nyia). Rolagem de encontro reduzida para 12%; limite de turno 36 preservado.
+### DEPOIS
+Verificar o menu, custos, datas e disparo de evento; revisar os eventos narrativos secundários para aleatoriedade sem bloquear progressão.
