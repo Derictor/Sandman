@@ -1,5 +1,5 @@
 <TRAIT_CARD_CARDS>
-  <TRAIT_CARD-BD_LORD_DREAMS UnlockCost="8" UseCost="4">
+  <TRAIT_CARD-BD_LORD_DREAMS UnlockCost="2" UseCost="4">
     <DescriptionInfo Name="DES_BD_CLASSE" Description="DES_BD_CLASSE_DES" IconName="BD_DRUMS_Classe" />
     <AddSubrace Value="SUBRACE-BD_DRUMS" />
     <DomainType Value="TAG-DOMAIN_INTELLECT" />
