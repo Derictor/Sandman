@@ -35,20 +35,20 @@
     <Entry Key="DES_BD_PHANTOM" Val="Phantom" />
     <Entry Key="DES_BD_PHANTOM_DES" Val="Fantasma do Sono. Mestre de misticismo e esquiva. Entidade etérea do mundo dos sonhos." />
     <Entry Key="DES_BD_ITEM_AREIA_SONHOS" Val="Areia dos Sonhos" />
-    <Entry Key="DES_BD_ITEM_AREIA_SONHOS_DES" Val="Areia mágica que induzem sono. Usada em receitas de construção de sonhos." />
+    <Entry Key="DES_BD_ITEM_AREIA_SONHOS_DES" Val="Areia mágica que induz o sono e pode ser utilizada em rituais oníricos." />
     <Entry Key="DES_BD_ITEM_MASCARA_SONO" Val="Máscara do Sono" />
-    <Entry Key="DES_BD_ITEM_MASCARA_SONO_DES" Val="Máscara que protege contra sonhos e induzem sono profundo no portador." />
-    <Entry Key="DES_BD_ITEM_PIPOCA_ONIRO" Val="Pipoca Oniro" />
-    <Entry Key="DES_BD_ITEM_PIPOCA_ONIRO_DES" Val="Lanche onírico que restaura moral e induzem sonhos lúcidos." />
+    <Entry Key="DES_BD_ITEM_MASCARA_SONO_DES" Val="Máscara que protege contra pesadelos e induz sono profundo em quem a utiliza." />
+    <Entry Key="DES_BD_ITEM_PIPOCA_ONIRO" Val="Pipoca Onírica" />
+    <Entry Key="DES_BD_ITEM_PIPOCA_ONIRO_DES" Val="Lanche onírico que restaura a moral e induz sonhos lúcidos." />
     <Entry Key="DES_BD_ITEM_AMPULETA_TEMPO" Val="Ampulheta do Tempo" />
     <Entry Key="DES_BD_ITEM_AMPULETA_TEMPO_DES" Val="Ampulheta que desacelera o tempo. Permite balas do matrix e esquiva perfeita." />
     <Entry Key="DES_BD_ITEM_COLAR_SONHOS" Val="Colar dos Sonhos" />
-    <Entry Key="DES_BD_ITEM_COLAR_SONHOS_DES" Val="Joia que protege contra pesadelos e aumenta conexão com entidades oníricas." />
+    <Entry Key="DES_BD_ITEM_COLAR_SONHOS_DES" Val="Joia que protege contra pesadelos e fortalece a conexão com entidades oníricas." />
     <Entry Key="DES_BD_TECH_SAND" Val="Tradição da Areia" />
     <Entry Key="DES_BD_TECH_SAND_DES" Val="Receitas: Sandman, Areia dos Sonhos." />
     <Entry Key="DES_BD_SANDMAN_1" Val="Sandman aprimorado" />
     <Entry Key="DES_BD_SANDMAN_1_DES" Val="Aprimora Sandman." />
-    <Entry Key="DES_BD_AREIA_1" Val="Areia dos Sonhos aprimorado" />
+    <Entry Key="DES_BD_AREIA_1" Val="Areia dos Sonhos aprimorada" />
     <Entry Key="DES_BD_AREIA_1_DES" Val="Aprimora Areia dos Sonhos." />
     <Entry Key="DES_BD_TECH_SLEEP" Val="Artes do Sono" />
     <Entry Key="DES_BD_TECH_SLEEP_DES" Val="Receitas: Máscara do Sono, Pipoca Oniro, Colar dos Sonhos." />
