@@ -40,8 +40,6 @@
     <ClassSkills Value="SKILL_PACK-BD_CLASSE" />
     <AdvancementSkills Value="SKILL_PACK-BD_AVANCO" />
     <GraphicMale Value="BD_DRUMS_Portrait" />
-    <GraphicMale Value="BD_DRUMS_Portrait" />
-    <GraphicFemale Value="BD_DRUMS_Portrait" />
     <GraphicFemale Value="BD_DRUMS_Portrait" />
     <DefaultCargo Chance="100" ItemCargo="ITEM_CARGO-BASIC_FEW_FOOD" />
     <DefaultCargo Chance="100" ItemCargo="ITEM_CARGO-BASIC_PACK_SUPPLIES" />
