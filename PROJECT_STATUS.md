@@ -31,3 +31,8 @@ Sandman custava 3 pontos iniciais, domínio Magia, e evento de recrutamento rola
 Carta UnlockCost=8, UseCost=4, domínio Intelecto (Marovit/Lada/Nyia). Rolagem de encontro reduzida para 12%; limite de turno 36 preservado.
 ### DEPOIS
 Verificar o menu, custos, datas e disparo de evento; revisar os eventos narrativos secundários para aleatoriedade sem bloquear progressão.
+
+
+### Ajuste do custo de desbloqueio (conferência visual)
+- God Points observados no perfil: 2. Sandman passa a UnlockCost 2 e UseCost 4, domínio Intelecto. Chance no evento 12%, a partir do turno 36.
+- Teste da carta por Marovit ainda pendente.
