@@ -3,7 +3,7 @@
     <DescriptionInfo Name="DES_BD_CLASSE" Description="DES_BD_CLASSE_DES" IconName="BD_DRUMS_Classe" />
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-ADD_RITUALS" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="ClassBlackDrs" />
   </SKILL-BD_CLASSE>
   <SKILL-BD_ARIA Rarity="0">
     <DescriptionInfo Name="DES_BD_ARIA" Description="DES_BD_ARIA_DES" IconName="SKILL_BD_ARIA" />
@@ -15,7 +15,7 @@
     <DescriptionInfo Name="DES_BD_SONO" Description="DES_BD_SONO_DES" IconName="SKILL_BD_SONO" />
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-BD_SONO" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="ClassBlackDrs" />
   </SKILL-BD_SONO>
   <SKILL-BD_HIPNOSE Rarity="0">
     <DescriptionInfo Name="DES_BD_HIPNOSE" Description="DES_BD_HIPNOSE_DES" IconName="SKILL_BD_HIPNOSE" />
@@ -58,7 +58,7 @@
     <DescriptionInfo Name="DES_BD_MATRIX" Description="DES_BD_MATRIX_DES" IconName="SKILL_BD_MATRIX" />
     <BaseEssence Amount="5" Tag="TAG-ESSENCE_GRAY" />
     <SkillSubskill Value="SUBSKILL-BD_MATRIX" />
-    <SkillGroupFilter Value="Fallback" />
+    <SkillGroupFilter Value="ClassBlackDrs" />
   </SKILL-BD_MATRIX>
   <SKILL-BD_SANDMAN Rarity="0">
     <DescriptionInfo Name="DES_BD_SANDMAN" Description="DES_BD_SANDMAN_DES" IconName="SKILL_BD_SANDMAN" />

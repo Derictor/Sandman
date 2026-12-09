@@ -1,0 +1,42 @@
+{
+  "mod": "BlackDrs",
+  "status": "OFFLINE EXPERIMENT - not installed",
+  "class_links_verified": {
+    "SKILL_PACK-BD_CLASSE": "SUBRACE-BD_DRUMS"
+  },
+  "localization_keys_verified": [
+    "DES_BD_CLASSE",
+    "DES_BD_CLASSE_DES"
+  ],
+  "localization_runtime": "NOT TESTED; screenshots showing DES_* could reflect an older mod or language cache",
+  "class_packs_preserved": [
+    "SKILL_PACK-BD_CLASSE"
+  ],
+  "changes": [
+    {
+      "file": "DATABASE_SKILLS_PACKS.xml",
+      "definition": "SKILL_PACK-BD_CLASSE",
+      "from": "Fallback",
+      "to": "ClassBlackDrs"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-BD_CLASSE",
+      "from": "Fallback",
+      "to": "ClassBlackDrs"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-BD_SONO",
+      "from": "Fallback",
+      "to": "ClassBlackDrs"
+    },
+    {
+      "file": "DATABASE_SKILLS_1_NATURAL.xml",
+      "definition": "SKILL-BD_MATRIX",
+      "from": "Fallback",
+      "to": "ClassBlackDrs"
+    }
+  ],
+  "mechanics_preserved": true
+}

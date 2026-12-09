@@ -5,7 +5,7 @@
     <GuarantedSkill Value="SKILL-BD_SONO" />
     <GuarantedSkill Value="SKILL-BD_MATRIX" />
     <SkillGroupFilters>
-      <SkillGroupSingleFilter Name="Fallback" Requirement="NecessaryType" />
+      <SkillGroupSingleFilter Name="ClassBlackDrs" Requirement="NecessaryType" />
     </SkillGroupFilters>
   </SKILL_PACK-BD_CLASSE>
   <SKILL_PACK-BD_AVANCO>
